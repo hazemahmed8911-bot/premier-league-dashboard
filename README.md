@@ -18,7 +18,9 @@ Interactive BI dashboard built with Streamlit and Plotly, analyzing 6,840 Premie
     streamlit run app.py
 
 ## Screenshots
-_(will be added)_
+![Overview](screenshots/overview.png)
+![Charts](screenshots/charts.png)
+![Relationship](screenshots/relationship.png)
 
 ## Business Recommendations
 
@@ -39,4 +41,3 @@ _(will be added)_
    near 2.45 (2006/2007). Highlight high-scoring eras in promotions, and study
    what drove the low-scoring seasons (tactics, rules, team mix) to keep the
    product attractive.
-_(will be added after analysis)_
